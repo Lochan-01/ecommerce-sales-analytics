@@ -1,0 +1,8 @@
+payment_method,orders,pct_of_orders,cancel_rate_pct,return_rate_pct
+UPI,9045,45.9,5.5,4.6
+Cash on Delivery,3056,15.5,13.7,8.9
+Credit Card,3050,15.5,5.9,4.7
+Debit Card,2314,11.7,5.1,4.7
+Net Banking,948,4.8,6.6,3.9
+Wallet,940,4.8,5.4,4.3
+Unknown,350,1.8,9.4,4.6

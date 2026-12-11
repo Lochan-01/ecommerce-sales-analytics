@@ -1,0 +1,16 @@
+region,city,revenue,customers,pct_of_total,region_pct_of_total
+South,Bengaluru,6254099.0,915,15.6,40.9
+North,Delhi,5591023.0,743,14.0,23.9
+West,Mumbai,5232360.0,717,13.1,25.2
+South,Chennai,3551652.0,523,8.9,40.9
+South,Hyderabad,3534910.0,499,8.8,40.9
+East,Kolkata,3064900.0,430,7.7,10.1
+West,Pune,2545661.0,387,6.4,25.2
+West,Ahmedabad,2301013.0,335,5.7,25.2
+North,Jaipur,1621275.0,215,4.0,23.9
+North,Lucknow,1537408.0,224,3.8,23.9
+South,Kochi,1527933.0,226,3.8,40.9
+South,Mysuru,1495059.0,231,3.7,40.9
+North,Chandigarh,809205.0,134,2.0,23.9
+East,Bhubaneswar,543438.0,98,1.4,10.1
+East,Patna,440642.0,70,1.1,10.1

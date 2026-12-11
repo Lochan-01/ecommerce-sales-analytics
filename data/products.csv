@@ -1,0 +1,47 @@
+product_id,product_name,category,unit_price,cost_price
+P1001,Wireless Earbuds,Electronics,1999,1657.0
+P1002,Smartwatch,Electronics,3499,2760.0
+P1003,Bluetooth Speaker,Electronics,2499,2105.0
+P1004,Power Bank 20000mAh,Electronics,1499,1271.0
+P1005,Laptop Backpack,Electronics,1299,989.0
+P1006,USB-C Charger,Electronics,899,702.0
+P1007,Mechanical Keyboard,Electronics,3999,3295.0
+P1008,Wireless Mouse,Electronics,799,648.0
+P1009,Cotton T-Shirt,Fashion,499,274.0
+P1010,Denim Jeans,Fashion,1499,786.0
+P1011,Kurta Set,Fashion,1799,1037.0
+P1012,Running Shoes,Fashion,2999,1719.0
+P1013,Saree,Fashion,2499,1379.0
+P1014,Hoodie,Fashion,1199,700.0
+P1015,Sneakers,Fashion,2199,1240.0
+P1016,Sunglasses,Fashion,999,524.0
+P1017,Non-stick Pan,Home & Kitchen,1199,853.0
+P1018,Mixer Grinder,Home & Kitchen,3299,2214.0
+P1019,Bedsheet Set,Home & Kitchen,999,726.0
+P1020,Water Bottle,Home & Kitchen,399,279.0
+P1021,Pressure Cooker,Home & Kitchen,1899,1319.0
+P1022,LED Desk Lamp,Home & Kitchen,899,611.0
+P1023,Storage Containers,Home & Kitchen,699,515.0
+P1024,Face Wash,Beauty,249,123.0
+P1025,Sunscreen SPF50,Beauty,449,219.0
+P1026,Hair Oil,Beauty,299,146.0
+P1027,Perfume,Beauty,1299,670.0
+P1028,Lipstick,Beauty,399,204.0
+P1029,Beard Trimmer,Beauty,1599,819.0
+P1030,Python Programming Book,Books,599,457.0
+P1031,Novel - Fiction,Books,349,284.0
+P1032,Exam Prep Guide,Books,449,331.0
+P1033,Self-help Book,Books,399,293.0
+P1034,Children's Story Book,Books,249,181.0
+P1035,Yoga Mat,Sports & Fitness,799,534.0
+P1036,Dumbbell Set,Sports & Fitness,2499,1709.0
+P1037,Cricket Bat,Sports & Fitness,1899,1228.0
+P1038,Skipping Rope,Sports & Fitness,249,156.0
+P1039,Badminton Racket,Sports & Fitness,1199,750.0
+P1040,Gym Gloves,Sports & Fitness,449,301.0
+P1041,Basmati Rice 5kg,Grocery,649,566.0
+P1042,Dry Fruits Pack,Grocery,899,779.0
+P1043,Green Tea,Grocery,299,248.0
+P1044,Coffee Powder,Grocery,399,342.0
+P1045,Olive Oil 1L,Grocery,799,682.0
+P1046,Snack Combo,Grocery,499,427.0

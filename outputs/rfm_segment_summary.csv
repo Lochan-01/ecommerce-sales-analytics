@@ -1,0 +1,8 @@
+segment,customers,revenue,avg_spend,avg_days_since_last,pct_customers,pct_revenue
+Champions,1406,19153307.4,13622.6,32.3,24.5,47.8
+Loyal,504,5724630.2,11358.4,116.5,8.8,14.3
+Needs Attention,1067,4464557.7,4184.2,87.3,18.6,11.1
+At Risk (big spenders gone quiet),607,3762602.8,6198.7,376.1,10.6,9.4
+Loyal (slipping),389,3652266.0,9388.9,284.2,6.8,9.1
+Lost / Hibernating,1296,2079037.2,1604.2,412.4,22.6,5.2
+New / Promising,478,1214177.4,2540.1,40.0,8.3,3.0

@@ -1,0 +1,11 @@
+=== RAW DATA ===
+customers: 6,000 rows | orders: 19,923 rows | order_items: 30,583 rows
+[1] Removed 220 duplicate order rows
+[2] City names: 24 spellings -> 15 real cities
+[3] Filled 90 missing ages with median age (31)
+[4] Filled 60 missing genders and 350 missing payment methods with 'Unknown'
+[5] Removed 40 order-item rows with quantity <= 0
+[6] Converted dates to real date type and added an age_group column
+=== CLEAN DATA ===
+customers: 6,000 | orders: 19,703 | order_items: 30,543
+Saved clean tables to ecommerce.db
